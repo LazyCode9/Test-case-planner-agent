@@ -1,0 +1,5 @@
+pydantic>=2.10,<3.0
+openpyxl>=3.1,<4.0
+pytest>=8.0,<9.0
+
+#ATATT3xFfGF0guZfUd6bXtVPxVtdm9mwKcH9lhaaw2q6QSz5y-EexLEH71gw_zSkl1WcvRaRt35sonHHWxh3ow63Pb4R0njIkEaIKgclRHcb7PNazn61I40iw0h7dYUCuzhtpmQuUm_hQ2wAKm0TlABARPFxcmIDkR-33ZIGuq4Z93L6tLj-wMA=AA941CE7
